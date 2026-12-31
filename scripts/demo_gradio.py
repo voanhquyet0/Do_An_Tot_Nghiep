@@ -432,7 +432,7 @@ def build_interface(restorer: MultiMethodRestorer, degrader: DegradationSimulato
     Demo tương tác cho đồ án tốt nghiệp:
     *"Nghiên cứu và phát triển hệ thống phục chế ảnh chân dung cũ ứng dụng học sâu"*
 
-    **SV**: Đặng Thành Tựu (MSSV 20225951) | **GVHD**: TS. Trịnh Văn Chiến
+    **SV**: Võ Anh Quyết (mssv: 102220081)  | **GVHD**: TS. Đặng Thiên Bình
     **Thiết bị đang chạy**: `{device.upper()}`
     """
 

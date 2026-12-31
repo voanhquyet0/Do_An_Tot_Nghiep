@@ -101,7 +101,7 @@ Scheduler:
 
 Mixed precision: FP16 (T4 hỗ trợ)
 
-Author: Đặng Thành Tựu
+Author: Võ Anh Quyết
 """
 from __future__ import annotations
 
